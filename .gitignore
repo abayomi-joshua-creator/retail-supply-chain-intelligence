@@ -1,6 +1,8 @@
 # Raw data is downloaded from Kaggle, never committed (size + licence)
 data/raw/*.csv
 data/raw/*.zip
+# Local SQLite warehouse — rebuilt by src/build_warehouse.py, never committed
+data/warehouse.db
 # Python
 __pycache__/
 *.pyc
