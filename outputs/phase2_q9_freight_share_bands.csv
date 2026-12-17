@@ -1,0 +1,7 @@
+freight_share_band,delivered_orders,avg_items_total_brl,avg_freight_brl,late_rate_pct,avg_review_score
+1. freight under 10% of basket,15256,367.67,19.78,8.3,4.21
+2. 10-20%,27671,143.61,20.76,7.9,4.18
+3. 20-35%,26077,89.47,23.42,8.0,4.15
+4. 35-60%,16856,58.33,25.74,8.1,4.12
+5. 60-100%,7535,33.87,24.87,8.2,4.13
+6. freight exceeds basket,3075,21.34,29.27,9.7,4.03

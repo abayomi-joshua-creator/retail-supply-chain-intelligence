@@ -1,0 +1,6 @@
+freight_band,delivered_orders,late_rate_pct,avg_delivery_days,avg_items_total_brl
+1. under R$10,11062,6.2,5.9,60.99
+2. R$10-20,52351,7.8,12.3,98.14
+3. R$20-35,20103,9.0,14.8,173.91
+4. R$35-60,9017,9.6,15.7,233.99
+5. R$60+,3937,9.7,16.2,457.71

@@ -1,0 +1,11 @@
+route_type,distance_band,delivered_orders,late_rate_pct,avg_delivery_days
+cross state,0. unknown,415,10.4,15.2
+cross state,1. under 100 km,139,5.0,8.9
+cross state,2. 100-500 km,21040,8.2,13.1
+cross state,3. 500-1000 km,24844,8.6,14.5
+cross state,4. 1000-2000 km,9677,10.8,18.0
+cross state,5. 2000+ km,5655,13.6,21.2
+same state,0. unknown,61,11.5,8.6
+same state,1. under 100 km,17774,6.4,6.5
+same state,2. 100-500 km,16009,5.8,9.4
+same state,3. 500-1000 km,856,3.4,10.1

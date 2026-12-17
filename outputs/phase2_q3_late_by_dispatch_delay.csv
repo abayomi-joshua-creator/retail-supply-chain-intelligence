@@ -1,0 +1,6 @@
+dispatch_band,delivered_orders,late_rate_pct,avg_delivery_days
+1. same/next day,29145,4.7,9.8
+2. 2-3 days,36972,6.8,11.7
+3. 4-5 days,16365,8.7,13.9
+4. 6-8 days,9024,12.3,16.3
+5. 9+ days,4949,28.3,24.1

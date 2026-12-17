@@ -1,0 +1,7 @@
+delivery_band,reviewed_orders,avg_review_score,pct_low_reviews_1_2,pct_five_star
+1. 7+ days early,70929,4.32,8.9,63.6
+2. early / on time,17234,4.2,10.2,57.4
+3. up to 3 days late,2636,3.77,19.1,43.1
+4. 4-7 days late,1773,2.32,61.3,18.1
+5. 8-14 days late,1748,1.75,78.0,7.9
+6. 15+ days late,1504,1.71,78.7,7.0

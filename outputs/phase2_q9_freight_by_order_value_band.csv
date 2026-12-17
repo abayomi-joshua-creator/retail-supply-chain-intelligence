@@ -1,0 +1,6 @@
+basket_band,delivered_orders,avg_items_total_brl,avg_freight_brl,freight_share_pct,avg_items_per_order
+1. basket under R$50,28790,31.84,15.4,48.4,1.05
+2. R$50-100,27726,75.45,19.14,25.4,1.1
+3. R$100-200,25307,143.68,24.94,17.4,1.17
+4. R$200-500,11147,297.92,35.12,11.8,1.32
+5. R$500+,3500,929.92,57.57,6.2,1.42

@@ -1,0 +1,7 @@
+route_type,dispatch_band,delivered_orders,historical_late_rate_pct
+cross state,dispatched 4+ days,19691,14.0
+same state,dispatched 4+ days,10647,11.0
+cross state,dispatched 2-3 days,23539,8.3
+cross state,dispatched <=1 day,18529,5.5
+same state,dispatched 2-3 days,13433,4.3
+same state,dispatched <=1 day,10616,3.3
