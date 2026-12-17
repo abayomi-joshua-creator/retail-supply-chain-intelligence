@@ -1,0 +1,13 @@
+# Raw data is downloaded from Kaggle, never committed (size + licence)
+data/raw/*.csv
+data/raw/*.zip
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Secrets / local config
+.env
+*.key
+# OS
+.DS_Store
