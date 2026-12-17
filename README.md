@@ -1,6 +1,6 @@
 # Retail & Supply Chain Intelligence Platform
 
-**Status: work in progress — Phases 1–2 done (warehouse + SQL analysis).**
+**Status: work in progress — Phases 1–3 done (warehouse + SQL analysis + customer analytics).**
 Findings below are claimed only where the phase that produced them is
 built and checked; later phases are listed as not yet done.
 
@@ -9,7 +9,7 @@ dataset (99,441 orders, 2016–2018): warehouse modelling, advanced SQL,
 customer analytics (RFM and cohorts), late-delivery prediction and
 demand forecasting.
 
-## Headline findings so far (Phase 2, delivered orders)
+## Headline findings so far (Phases 2–3, delivered orders)
 
 - **8.1% of delivered orders were late** (7,826 of 96,470), on
   R$13.22M of delivered revenue (average order value R$137.04).
@@ -25,9 +25,23 @@ demand forecasting.
 - **Value is concentrated, loyalty is rare:** the top 10% of
   customers by spend drive 41.1% of revenue, yet only 3.0% of
   customers ever placed a second delivered order.
+- **97.0% of customers bought exactly once** (Phase 3), so textbook
+  RFM frequency quintiles would be noise. Adapted segmentation
+  (repeat buyers separate; one-time buyers by recency × spend) shows
+  high-value one-time buyers are 19.4% of customers but 53.4% of
+  revenue, while all repeat buyers together are 5.5% of revenue.
+- **The second-order window is 30 days:** 50.4% of repeat customers
+  placed order two within a month. Mature cohorts repeat at only
+  1.76% cumulatively by month 6, with no improving trend.
+- **A late first delivery cuts repeat rate** from 1.95% to 1.55%
+  (180-day window, equal observation time); first category is the
+  strongest repeat signal (fashion bags/accessories 3.08% vs
+  cool_stuff 1.05%).
 
-Full write-up with caveats: [`docs/findings-phase2.md`](docs/findings-phase2.md).
-Result tables: `outputs/phase2_*.csv`. Charts: `charts/`.
+Full write-ups with caveats: [`docs/findings-phase2.md`](docs/findings-phase2.md),
+[`docs/findings-phase3.md`](docs/findings-phase3.md).
+Result tables: `outputs/phase2_*.csv`, `outputs/phase3_*.csv`.
+Charts: `charts/`.
 
 ## Business questions
 
@@ -35,7 +49,7 @@ Result tables: `outputs/phase2_*.csv`. Charts: `charts/`.
 2. Which sellers consistently underperform? — **answered (Phase 2)**
 3. What factors contribute to late deliveries? — **answered (Phase 2)**
 4. How does delivery performance affect customer satisfaction? — **answered (Phase 2)**
-5. Which customers are most valuable to the business? — **answered (Phase 2, descriptive; RFM in Phase 3)**
+5. Which customers are most valuable to the business? — **answered (Phases 2–3, incl. adapted RFM + cohorts)**
 6. What will product demand look like over the next 30, 60 and 90 days? — not yet (Phase 4)
 7. Which orders are at risk of being delivered late? — descriptive groundwork only; model in Phase 4
 8. Which geographical locations require operational improvements? — **answered (Phase 2)**
@@ -53,7 +67,14 @@ Result tables: `outputs/phase2_*.csv`. Charts: `charts/`.
    functions, NTILE deciles, 3-month rolling averages) in
    [`sql/business_questions.sql`](sql/business_questions.sql),
    executed by `src/run_sql_analysis.py`.
-3. **Customer analytics** — RFM segmentation, cohort retention. Not yet done.
+3. **Customer analytics — done.** Adapted RFM segmentation (97%
+   one-time buyers make frequency quintiles degenerate — repeat
+   buyers segmented separately, one-time buyers by recency × spend),
+   monthly cohort repeat rates with censoring flags, time-to-second
+   order, and first-order repeat predictors, in
+   [`sql/customer_analytics.sql`](sql/customer_analytics.sql),
+   executed by `src/run_customer_analytics.py`. Segments reconcile
+   exactly to 93,350 customers and R$13,220,248.93.
 4. **Prediction** — late-delivery model, 30/60/90-day demand forecast. Not yet done.
 5. **Dashboards + write-up** — executive views, recommendations (Q10). Not yet done.
 
@@ -67,6 +88,7 @@ Tools actually used so far: Python (pandas, matplotlib) and SQL
 python3 src/check_data.py        # validate the raw files
 python3 src/build_warehouse.py   # build data/warehouse.db (gitignored)
 python3 src/run_sql_analysis.py  # run Phase 2 SQL -> outputs/ + charts/
+python3 src/run_customer_analytics.py  # Phase 3 RFM/cohorts -> outputs/ + charts/
 ```
 
 ## Data

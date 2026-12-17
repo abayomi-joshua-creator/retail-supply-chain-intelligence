@@ -1,0 +1,7 @@
+segment,customers,customer_share_pct,revenue_brl,revenue_share_pct,avg_order_value_brl,avg_recency_days,avg_frequency,pct_customers_orders_late,avg_review_score
+1. Repeat loyal (3+ orders),228,0.24,97133.85,0.73,125.33,202.0,3.4,6.5,4.39
+2. Repeat buyers (2 orders),2573,2.76,631274.9,4.78,122.67,221.0,2.0,7.1,4.19
+3. Recent high-value one-time,7433,7.96,2941523.13,22.25,395.74,94.0,1.0,8.8,4.09
+4. Recent one-time,29550,31.66,2242726.55,16.96,75.9,92.0,1.0,8.7,4.22
+5. Lapsed high-value one-time (win-back),10674,11.43,4121132.47,31.17,386.09,342.0,1.0,8.8,4.04
+6. Lapsed one-time,42892,45.95,3186458.03,24.1,74.29,338.0,1.0,7.6,4.15

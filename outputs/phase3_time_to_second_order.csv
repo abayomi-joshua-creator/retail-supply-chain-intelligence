@@ -1,0 +1,6 @@
+time_to_second_band,repeat_customers,share_of_repeaters_pct,avg_days_in_band
+0-30 days,1412,50.4,5.2
+31-90 days,495,17.7,56.1
+91-180 days,409,14.6,131.7
+181-365 days,403,14.4,254.2
+Over 365 days,82,2.9,438.4

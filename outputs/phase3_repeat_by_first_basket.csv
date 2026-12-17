@@ -1,0 +1,6 @@
+first_basket_band,first_customers,repeated_within_180d,repeat_rate_180d_pct,avg_first_basket_brl
+Under R$50,16678,320,1.92,31.82
+R$50-99,16416,318,1.94,75.61
+R$100-199,13966,265,1.9,144.39
+R$200-499,6498,136,2.09,297.78
+R$500+,1965,27,1.37,924.29
