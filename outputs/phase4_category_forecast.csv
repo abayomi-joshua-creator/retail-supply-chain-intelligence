@@ -1,0 +1,16 @@
+category,month,horizon_days,method,forecast_items
+bed_bath_table,2018-09,30,moving_average_3,678.6666666666666
+bed_bath_table,2018-10,60,moving_average_3,678.6666666666666
+bed_bath_table,2018-11,90,moving_average_3,678.6666666666666
+health_beauty,2018-09,30,moving_average_3,826.6666666666666
+health_beauty,2018-10,60,moving_average_3,826.6666666666666
+health_beauty,2018-11,90,moving_average_3,826.6666666666666
+sports_leisure,2018-09,30,moving_average_3,450.0
+sports_leisure,2018-10,60,moving_average_3,450.0
+sports_leisure,2018-11,90,moving_average_3,450.0
+furniture_decor,2018-09,30,moving_average_3,422.6666666666667
+furniture_decor,2018-10,60,moving_average_3,422.6666666666667
+furniture_decor,2018-11,90,moving_average_3,422.6666666666667
+computers_accessories,2018-09,30,moving_average_3,411.0
+computers_accessories,2018-10,60,moving_average_3,411.0
+computers_accessories,2018-11,90,moving_average_3,411.0
